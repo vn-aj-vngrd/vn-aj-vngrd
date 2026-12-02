@@ -4,7 +4,7 @@
 
 ### AI Product Engineer / Software Engineer. I build AI agents and the web, mobile, and backend products around them.
 
-Full-Stack Developer at Full Scale Teams PH · Cebu, Philippines (UTC+8) · Open to remote AI Engineer and Software Engineer roles
+AI Product Engineer at Casper Studios · Cebu, Philippines (UTC+8) · Open to remote AI Engineer and Software Engineer roles
 
 [![Portfolio](https://img.shields.io/badge/Explore_the_portfolio-155EEF?style=for-the-badge&logo=vercel&logoColor=white)](https://vanajvanguardia.tech)
 [![Hiring brief](https://img.shields.io/badge/Hiring_brief-121416?style=for-the-badge)](https://vanajvanguardia.tech/hire)
@@ -18,7 +18,7 @@ Full-Stack Developer at Full Scale Teams PH · Cebu, Philippines (UTC+8) · Open
 
 I turn product requirements into shipped software, from user flows and interfaces to APIs, databases, tests, and deployment. My primary ecosystem is TypeScript, React, and Next.js, with professional work in React and C# / ASP.NET Core on AWS, and mobile apps in React Native and Swift.
 
-The AI I ship is agents inside real products: they read through scoped, validated tools and wait for a person's approval before anything is saved. At work I built AI Reviewer and AI Insights for a client product.
+The AI I ship is agents inside real products: they read through scoped, validated tools and wait for a person's approval before anything is saved. At Casper Studios I build Claude into client operations with agent skills and MCP connectors. Before that, at Full Scale Teams PH, I built AI Reviewer and AI Insights for a client product.
 
 I build with Claude Code through two software factories I made, for personal and client work. Each takes a ticket through a plan, a test-first build, review, and proof, and stops at a pull request I review.
 
@@ -37,7 +37,6 @@ scope     assumptions    product    behavior    release
 | **Viya** | Keeps trip itineraries, budgets, documents, bookings, and reviewable AI-assisted updates in one mobile workspace. | TypeScript · React Native · Expo · Convex · Clerk | [Case study](https://vanajvanguardia.tech/work/viya) · [Source](https://github.com/vn-aj-vngrd/viya-app) |
 | **ACSFI** | Gives a nonprofit a responsive public website and structured CMS for programs, activity reports, events, and media. | Next.js · TypeScript · Strapi · MySQL · Docker | [Case study](https://vanajvanguardia.tech/work/acsfi) · [Live](https://www.astro-foundation.com/) |
 | **AQD** | A private iPhone closet with an on-device agent on Apple Foundation Models: no account, no backend, no cloud AI. Its release eval gate passed over 24 live runs. | Swift · SwiftUI · SwiftData · Foundation Models | [Case study](https://vanajvanguardia.tech/work/aqd) · [Source](https://github.com/vn-aj-vngrd/aqd) |
-| **Balay** | A fun experiment: a two-storey tropical-modern house you can walk through in the browser, drawn live from one typed layout. | React · TypeScript · three.js · Vite | [Case study](https://vanajvanguardia.tech/work/balay) · [Live](https://balay.vanajvanguardia.tech/) |
 
 > Each claim, with a link to its proof, is in the [hiring brief](https://vanajvanguardia.tech/hire). AI assistants can read the whole profile at [llms.txt](https://vanajvanguardia.tech/llms.txt).
 
